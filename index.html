@@ -1,34 +1,14 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
   <meta charset="UTF-8">
+  <title>Super Mario Flash</title>
   <style>
-    body { margin: 0; background: #000; display: flex; justify-content: center; align-items: center; height: 100vh; }
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
+    iframe { width: 100%; height: 100%; border: none; }
   </style>
 </head>
 <body>
-  <div id="juego" style="width: 640px; height: 480px;"></div>
-
-  <script>
-    window.RufflePlayer = window.RufflePlayer || {};
-    window.RufflePlayer.config = {
-      "autoplay": "on",
-      "unmuteOverlay": "visible",
-      "spoofUrl": "http://pouetpu-games.com"
-    };
-  </script>
-  <script src="https://unpkg.com"></script>
-  <script>
-    window.addEventListener("load", () => {
-      const ruffle = window.RufflePlayer.newest();
-      const player = ruffle.createPlayer();
-      player.style.width = "640px";
-      player.style.height = "480px";
-      document.getElementById("juego").appendChild(player);
-      
-      // Cargamos una versión limpia y sin bloqueos desde Internet Archive
-      player.load("https://archive.org");
-    });
-  </script>
+  <iframe src="https://archive.org" allowfullscreen></iframe>
 </body>
 </html>
