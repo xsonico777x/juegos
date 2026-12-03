@@ -25,7 +25,9 @@
       player.style.width = "640px";
       player.style.height = "480px";
       document.getElementById("juego").appendChild(player);
-      player.load("super-mario-flash.swf");
+      
+      // Cargamos una versión limpia y sin bloqueos desde Internet Archive
+      player.load("https://archive.org");
     });
   </script>
 </body>
